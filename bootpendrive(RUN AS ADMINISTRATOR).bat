@@ -9,7 +9,9 @@ echo select disk %dysk% >> "%temp%\dp1.txt"
 echo clean >> "%temp%\dp1.txt"
 echo create partition primary >> "%temp%\dp1.txt"
 echo select partition 1 >> "%temp%\dp1.txt"
-echo format fs=ntfs >> "%temp%\dp1.txt"
+echo format fs=ntfs quick >> "%temp%\dp1.txt"
+echo active >> "%temp%\dp1.txt"
+echo exit >> "%temp%\dp1.txt"
 diskpart /s "%temp%\dp1.txt"
 
 
