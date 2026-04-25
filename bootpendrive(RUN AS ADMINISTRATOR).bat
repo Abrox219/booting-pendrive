@@ -4,7 +4,7 @@ echo list disk > "%temp%\dp.txt"
 echo exit >> "%temp%\dp.txt"
 
 diskpart /s "%temp%\dp.txt"
-set /p dysk=wybierz numerek urzadenia do bootowania(WYBIERZ DOKŁADNIE URZADZENIE ZEBY SIE NIE POMYLIC):
+set /p dysk=select the boot device number (CHOOSE THE DEVICE EXACTLY TO AVOID MISTAKES):
 echo select disk %dysk% >> "%temp%\dp1.txt"
 echo clean >> "%temp%\dp1.txt"
 echo create partition primary >> "%temp%\dp1.txt"
